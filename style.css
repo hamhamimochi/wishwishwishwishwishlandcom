@@ -9,7 +9,10 @@
   --border-medium: #a2a9b1;
   --border-dark: #54595d;
   --link-color: #3366cc;
-  --base-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Apple SD Gothic Neo", "Malgun Gothic", Roboto, Helvetica, Arial, sans-serif;
+  --base-font: "Noto Sans TC", "Noto Sans KR", sans-serif;
+  body.mode-ko {
+  --base-font: "Noto Sans KR", "Noto Sans TC", sans-serif;
+}
 }
 
 * {
@@ -168,7 +171,7 @@ body {
 }
 
 .article-title {
-  font-family: "Linux Libertine", Georgia, Times, "Noto Serif TC", "Noto Serif KR", serif;
+  font-family: var(--base-font);
   font-size: 26px;
   font-weight: 500;
   color: #262626;
@@ -331,7 +334,7 @@ body {
 }
 
 h2.section-heading {
-  font-family: "Linux Libertine", Georgia, Times, "Noto Serif TC", "Noto Serif KR", serif;
+  font-family: var(--base-font);
   font-size: 20px;
   font-weight: 500;
   border-bottom: 1px solid var(--border-light);
@@ -497,26 +500,3 @@ body.mode-ko p { text-align: left; }
 .infobox-table td { word-break: normal; overflow-wrap: anywhere; }
 body.mode-ko .infobox-table td { word-break: keep-all; }
 
-body {
-  font-family: "Noto Sans TC", "Noto Sans KR", sans-serif;
-}
-
-body.mode-ko {
-  font-family: "Noto Sans KR", "Noto Sans TC", sans-serif;
-}
-
-.lang-btn,
-.lang-dropdown button,
-.drawer-title,
-.article-title,
-h2.section-heading,
-h3.subsection-heading,
-.wiki-footer strong {
-  font-family: inherit;
-}
-
-h2.section-heading {
-  font-size: 22px;
-  font-weight: 400;
-  border-bottom-color: #a2a9b1;
-}
