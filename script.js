@@ -32,3 +32,12 @@ window.addEventListener('click', function(e) {
     document.getElementById('langDropdown').classList.remove('show');
   }
 });
+
+document.querySelectorAll('.ref-back').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const n = a.closest('li').id.replace('cite_note-', '');
+    const lang = document.body.classList.contains('mode-ko') ? 'ko' : 'zh';
+    document.getElementById(`cite_ref-${n}-${lang}`).scrollIntoView({ block: 'center' });
+  });
+});
