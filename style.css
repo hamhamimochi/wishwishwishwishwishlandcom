@@ -491,3 +491,8 @@ body.mode-ko .lang-zh {
 body.mode-ko .lang-ko {
   display: revert;
 }
+
+body.mode-ko { word-break: keep-all; overflow-wrap: break-word; }
+body.mode-ko p { text-align: left; }
+.infobox-table td { word-break: normal; overflow-wrap: anywhere; }
+body.mode-ko .infobox-table td { word-break: keep-all; }
